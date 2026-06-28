@@ -1,0 +1,9 @@
+{
+  "name": "task-tracker-backend",
+  "description": "Task Tracker Backend API",
+  "buildCommand": "npm install",
+  "startCommand": "npm start",
+  "engines": {
+    "node": ">=18"
+  }
+}

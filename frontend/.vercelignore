@@ -1,0 +1,3 @@
+# Vercel Ignore Build Step
+dist
+node_modules
